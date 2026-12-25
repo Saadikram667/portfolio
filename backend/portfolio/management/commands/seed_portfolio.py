@@ -28,7 +28,7 @@ class Command(BaseCommand):
                 "monogram": "CN.",
                 "headline": "AI & Cybersecurity Software Engineer",
                 "subheadline": (
-                    "5th-semester CS student (3.86 CGPA) building deep-learning diagnostics, "
+                    "5th-semester CS student (3.79 CGPA) building deep-learning diagnostics, "
                     "automated Django AI pipelines, computer-vision camera controllers, and "
                     "security-conscious full-stack systems."
                 ),
@@ -50,7 +50,7 @@ class Command(BaseCommand):
                 "avatar_url": "/assets/saad-portrait.jpg",
                 "resume_url": "",
                 "hero_stats": [
-                    {"value": "3.86", "label": "CS CGPA · 5th Sem"},
+                    {"value": "3.79", "label": "CS CGPA · 5th Sem"},
                     {"value": "3 yrs", "label": "Coding Experience"},
                     {"value": "2", "label": "Hackathon Builds"},
                 ],
@@ -410,13 +410,13 @@ class Command(BaseCommand):
             },
             {
                 "slug": "dsu-bs-computer-science",
-                "title": "BS Computer Science (CGPA: 3.86)",
+                "title": "BS Computer Science (CGPA: 3.79)",
                 "organization": "DHA Suffa University · Karachi, Pakistan",
                 "category": "education",
                 "date_range": "2024 – Ongoing (5th Semester)",
                 "summary": "Undergraduate Computer Science program focused on AI/ML, data pipelines, database systems, microcontrollers, and cybersecurity.",
                 "highlights": [
-                    "Maintaining a 3.86 CGPA currently in the 5th semester",
+                    "Maintaining a 3.79 CGPA currently in the 5th semester",
                     "Research interests: Machine Learning, Data Pipelines, Microcontrollers, Ethical Hacking & Security Compliance",
                 ],
                 "order": 5,
