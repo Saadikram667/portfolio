@@ -9,7 +9,7 @@ export const FALLBACK_PORTFOLIO: PortfolioPayload = {
     monogram: 'CN.',
     headline: 'AI & Cybersecurity Software Engineer',
     subheadline:
-      '5th-semester CS student (3.86 CGPA) building deep-learning diagnostics, automated Django AI pipelines, and security-conscious full-stack systems.',
+      '5th-semester CS student (3.79 CGPA) building deep-learning diagnostics, automated Django AI pipelines, and security-conscious full-stack systems.',
     bio: 'Computer Science student at DHA Suffa University and President of TVCSS, building under the studio identity Crimson Nova.',
     status_text: 'Open to AI & Cybersecurity Roles',
     is_available: true,
@@ -22,7 +22,7 @@ export const FALLBACK_PORTFOLIO: PortfolioPayload = {
     avatar_image: '/assets/saad-portrait.jpg',
     resume_url: '/assets/Saad_Ikram_CV.pdf',
     hero_stats: [
-      { value: '3.86', label: 'CS CGPA · 5th Sem' },
+      { value: '3.79', label: 'CS CGPA · 5th Sem' },
       { value: '3 yrs', label: 'Coding Experience' },
       { value: '2', label: 'Hackathon Builds' },
     ],
